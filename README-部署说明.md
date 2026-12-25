@@ -29,8 +29,8 @@ npx wrangler deploy
 
 继续使用现有配置即可（密钥格式）：
 
-- `ADMIN_USERS` KV 绑定
-- `APP_USERNAME` 账号
-- `APP_PASSWORD` 密码
+- `ADMIN_USERS` KV 绑定（自动创建绑定）
+- `APP_USERNAME` 账号（自定义）
+- `APP_PASSWORD` 密码（自定义） -^MOEMAIL_BASE_URL^moemail的URL地址
 - `MOEMAIL_API_KEY` 邮件密钥
 - 建议配置 `PUBLIC_LINK_SECRET` 随意填写
